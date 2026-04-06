@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: 
+  
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:org/springframework/batch/core/schema-h2.sql
+
+  batch:
+    jdbc:
+      initialize-schema: never
+    
+
+  h2:
+    console:
+      enabled: true
+      
+server:
+  port: 8081
